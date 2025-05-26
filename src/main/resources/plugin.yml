@@ -1,0 +1,9 @@
+name: SfTextureFixer
+author: balugaq
+description: This is a Slimefun addon.
+main: com.balugaq.stf.SfTextureFixer
+website: https://github.com/balugaq/SfTextureFixer
+version: ${project.version}
+api-version: 1.17
+depend:
+  - Slimefun
